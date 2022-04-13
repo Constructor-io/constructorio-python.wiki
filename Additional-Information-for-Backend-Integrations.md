@@ -25,7 +25,6 @@ In summary, here are the fields that should be sent with all requests originatin
 #### Request service url & Constructor security token
 The request service url and Constructor security token are set during the instantiation of the Python client. Here's an example of how that looks like:
 ```python
-ConstructorIO constructor = new ConstructorIO("x-cnstrc-token-85927ad98f0a82as14")
 from constructor_io.constructor_io import ConstructorIO
 
 constructorio = ConstructorIO({
