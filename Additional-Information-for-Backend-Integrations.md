@@ -42,7 +42,7 @@ Information about the user will be passed with each request using the `user_para
 user_parameters = {
     'client_id': '5a23dd74-5672-4379-878c-9182912d2710',
     'session_id': 2,
-    'user_ip': '30.19.91.1, 293.19.20.21, 90.28.39.22',
+    'user_ip': '30.19.91.1',
     'user_agent': 'Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/99.0.4844.84 Safari/537.36',
     'user_id': 'user-id-1A8r9c663D7C',
 }
