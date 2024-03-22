@@ -15,10 +15,10 @@ In summary, here are the fields that should be sent with all requests originatin
     * Containing the IP of the origin request from the users browser.
 * user_parameters.client_id & user_parameters.session_id (**Mandatory**)
     * The client and session id parameters live in the browser's cookies and are sent along with all requests. You should be able to grab them from the `ConstructorioID_client_id` and `ConstructorioID_session_id` cookies, respectively
+* user_parameters.user_id (**Mandatory for logged-in users**)
+    * A unique internal identifier for a logged-in user. Used for cross device personalization.
 * user_parameters.user_agent
     * Containing the User-Agent of the origin request from the users browser
-* user_parameters.user_id
-    * A unique internal identifier for a logged-in customer
 
 ## Python Snippets
 
